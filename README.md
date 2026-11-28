@@ -39,3 +39,32 @@
 </details>
 
 <p align="center"><sub>🌴🥥🌺 Hawaiian Hibiscus on Obsidian Black🌴🥥🌺</sub></p>
+
+
+---
+
+## Linear A and Linear B corpus process
+
+Research by Audrey Walter-Evans (ORCID [0009-0004-9108-3995](https://orcid.org/0009-0004-9108-3995)).
+
+This is the public process only. Source editions named here are published. Private holdings, counts, hashes, paths, and readings stay off this page.
+
+```mermaid
+flowchart LR
+  Sources --> Intake
+  Intake --> Provenance[Provenance check]
+  Provenance --> Working[Working corpus]
+  Working --> Pipeline
+  Pipeline --> Tests
+  Tests --> Results
+```
+
+**Sources** (published editions): GORILA, RILA-S1, SigLA, lineara.xyz, linearb.xyz, DAMOS.
+
+1. **Sources** — start from those published editions.
+2. **Intake** — bring a copy in for private research use.
+3. **Provenance check** — confirm the source and that the file matches the saved checksum. If it does not match, stop.
+4. **Working corpus** — the checked file becomes the working corpus. Totals are used as they stand. They are not adjusted to fit.
+5. **Pipeline** — normalise, validate, and export.
+6. **Tests** — run the checks on real data only.
+7. **Results** — keep results separate from the corpus. Readings do not go back into the corpus.
